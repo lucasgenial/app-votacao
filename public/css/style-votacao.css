@@ -1,0 +1,167 @@
+/* --- BASE INSTITUCIONAL NOVA --- */
+:root {
+    --cor-primaria: #00576D;
+    --cor-secundaria: #F7931E;
+    --fundo-claro: #F2F2F2;
+    --fonte-principal: 'Montserrat', sans-serif;
+}
+
+body {
+    font-family: var(--fonte-principal);
+    background-color: var(--fundo-claro);
+    color: var(--cor-primaria);
+}
+
+
+header {
+    background-color: var(--cor-primaria);
+    padding: 20px 0;
+    text-align: center;
+}
+
+header .logos img {
+    max-height: 60px;
+}
+
+
+.container {
+    max-width: 900px;
+    margin: 30px auto;
+    background: #fff;
+    border-radius: 8px;
+    padding: 30px;
+    box-shadow: 0 0 12px rgba(0,0,0,0.1);
+    text-align: center;
+    box-sizing: border-box;
+}
+
+.titulo {
+    font-size: 24px;
+    font-weight: 600;
+    margin-bottom: 10px;
+}
+
+.subtitulo {
+    font-size: 16px;
+    color: #F7931E;
+    margin-bottom: 20px;
+}
+
+.eventos {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 20px;
+}
+
+.card-evento {
+    background-color: #F2F2F2;
+    border: 1px solid #ccc;
+    border-radius: 6px;
+    width: 280px;
+    padding: 20px;
+    text-align: left;
+}
+
+.card-evento h4 {
+    margin: 0 0 10px;
+    color: #00576D;
+}
+
+.card-evento p {
+    font-size: 14px;
+    color: #333;
+}
+
+.card-evento a {
+    display: inline-block;
+    background-color: #F7931E;
+    color: #fff;
+    padding: 8px 15px;
+    border-radius: 5px;
+    text-decoration: none;
+    margin-top: 10px;
+}
+
+.card-evento a:hover {
+    background-color: #e87c00;
+}
+
+.mensagem-vazia {
+    margin-top: 20px;
+    color: #888;
+}
+
+footer {
+    background-color: transparent;
+    padding: 20px;
+    font-size: 12px;
+    text-align: center;
+    color: #666;
+}
+
+/* --- ELEMENTOS DO ANTIGO QUE VALEM SER MANTIDOS --- */
+
+/* Tabelas com metadados */
+.meta-table td {
+    background: #f1f1f1;
+    padding: 10px;
+    font-weight: bold;
+}
+
+.meta-table td:last-child {
+    background: #e0e0e0;
+    font-weight: normal;
+}
+
+/* Estilo para ranking em tabelas com destaque */
+#tabela-ranking tbody tr {
+    transition: transform 0.2s ease-in-out, box-shadow 0.2s ease-in-out;
+    cursor: pointer;
+}
+
+#tabela-ranking tbody tr:hover {
+    transform: scale(1.01);
+    box-shadow: 0 4px 10px rgba(0, 0, 0, 0.08);
+    background-color: #f8f9fa !important;
+}
+
+@media (hover: hover) and (pointer: fine) {
+    #tabela-ranking tbody tr:hover {
+        transform: scale(1.01);
+        box-shadow: 0 4px 10px rgba(0, 0, 0, 0.08);
+        background-color: #f8f9fa !important;
+    }
+}
+
+/* Cards de resumo (opcional: se usará painéis com ícones) */
+.card-summary {
+    flex: 1;
+    border-radius: 10px;
+    color: white;
+    padding: 15px;
+    background: #fff;
+    box-shadow: 0 2px 6px rgba(0, 0, 0, 0.1);
+    transition: transform 0.2s ease-in-out;
+}
+
+.card-summary:hover {
+    transform: scale(1.03);
+}
+
+.card-summary.green {
+    background: linear-gradient(135deg, #28a745, #45c96a);
+}
+
+.card-summary.red {
+    background: linear-gradient(135deg, #dc3545, #ff5c70);
+}
+
+.card-summary.blue {
+    background: linear-gradient(135deg, #007bff, #00aaff);
+}
+
+.card-summary i {
+    float: right;
+    font-size: 30px;
+}

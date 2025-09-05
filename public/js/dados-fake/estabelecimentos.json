@@ -1,0 +1,54 @@
+{
+    "data": [
+        {
+            "id": 1,
+            "nome": "CICOM - Costa do Descobrimento",
+            "email": "costadodescobrimento@cicom.ba.gov.br",
+            "situacao":true,
+            "usuario": {
+                "id": 15,
+                "nome": "Office"
+            }
+        },
+        {
+            "id": 2,
+            "nome": "CICOM - Caatinga",
+            "email": "caatinga@cicom.ba.gov.br",
+            "situacao":true,
+            "usuario": {
+                "id": 15,
+                "nome": "Office"
+            }
+        },
+        {
+            "id": 3,
+            "nome": "CICOM - Centro Sul",
+            "email": "centro-sul@cicom.ba.gov.br",
+            "situacao":true,
+            "usuario": {
+                "id": 15,
+                "nome": "Office"
+            }
+        },
+        {
+            "id": 4,
+            "nome": "CICOM - Portal do Sertão",
+            "email": "portaldosertao@cicom.ba.gov.br",
+            "situacao":true,
+            "usuario": {
+                "id": 15,
+                "nome": "Office"
+            }
+        },
+        {
+            "id": 5,
+            "nome": "CICOM - Regional Velho Chico",
+            "email": "reg-velhochico@cicom.ba.gov.br",
+            "situacao":true,
+            "usuario": {
+                "id": 15,
+                "nome": "Office"
+            }
+        }
+    ]
+}

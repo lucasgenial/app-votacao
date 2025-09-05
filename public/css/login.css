@@ -1,0 +1,46 @@
+.logo{
+    font-weight: 800;
+    padding: 1.5rem 1rem;
+    text-align: center;
+    text-transform: uppercase;
+    letter-spacing: .05rem;
+}
+
+.logo .icone-logo i {
+    display: inline;
+    font-size: 3rem;
+}
+.logo .texto {
+    display: inline;
+    font-size: 2rem;
+}
+
+.logo a {
+    color: #224abe;
+    text-decoration: none;
+}
+
+@media (min-width: 768px){
+    .logo{
+        font-weight: 800;
+        padding: 1.5rem 1rem;
+        text-align: center;
+        text-transform: uppercase;
+        letter-spacing: .05rem;
+    }
+
+    .logo .icone-logo i {
+        display: inline;
+        font-size: 3rem;
+    }
+
+    .logo .texto {
+        display: inline;
+        font-size: 2rem;
+    }
+
+    .logo a {
+        color: #224abe;
+        text-decoration: none;
+    }
+}

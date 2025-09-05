@@ -1,0 +1,12 @@
+/* Deixa o TinyMCE com aparência de input Bootstrap */
+.tox.tox-tinymce {
+    border: 1px solid #ced4da !important;
+    border-radius: 0.375rem !important;
+    box-shadow: none !important;
+    padding: 0 !important;
+}
+
+.tox.tox-tinymce:focus-within {
+    border-color: #86b7fe !important;
+    box-shadow: 0 0 0 0.25rem rgba(13, 110, 253, 0.25) !important;
+}

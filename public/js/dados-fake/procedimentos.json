@@ -1,0 +1,82 @@
+{
+    "data": [
+        {
+            "id": 1,
+            "nome": "Uso adequado do Script Geral (Script de iniciação, agradecimento e finalização, chamadas de trote e muda)",
+            "dt_criacao": "01/01/2023",
+            "situacao":true
+        },
+        {
+            "id": 2,
+            "nome": "Identificação do Solicitante",
+            "dt_criacao": "01/01/2023",
+            "situacao":true
+        },
+        {
+            "id": 3,
+            "nome": "Cronologia de preenchimento",
+            "dt_criacao": "01/01/2023",
+            "situacao":true
+        },
+        {
+            "id": 4,
+            "nome": "Formalidade no trato",
+            "dt_criacao": "01/01/2023",
+            "situacao":true
+        },
+        {
+            "id": 6,
+            "nome": "Uso de gírias e vícios lingüísticos durante o diálogo",
+            "dt_criacao": "01/01/2023",
+            "situacao":true
+        },
+        {
+            "id": 7,
+            "nome": "Coleta de dados a partir do texto predefinido",
+            "dt_criacao": "01/01/2023",
+            "situacao":true
+        },
+        {
+            "id": 8,
+            "nome": "Transmite segurança nas informações prestadas",
+            "dt_criacao": "01/01/2023",
+            "situacao":true
+        },
+        {
+            "id": 9,
+            "nome": "Uso de escuta ativa ",
+            "dt_criacao": "01/01/2023",
+            "situacao":true
+        },
+        {
+            "id": 10,
+            "nome": "Utiliza entonação clara e objetiva",
+            "dt_criacao": "01/01/2023",
+            "situacao":true
+        },
+        {
+            "id": 11,
+            "nome": "Cumpre procedimento operacionais",
+            "dt_criacao": "01/01/2023",
+            "situacao":true
+        },
+        {
+            "id": 12,
+            "nome": "Registro no sistema / preenchimento",
+            "dt_criacao": "01/01/2023",
+            "situacao":true
+        },
+        {
+            "id": 13,
+            "nome": "Registro de Rechamadas",
+            "dt_criacao": "01/01/2023",
+            "situacao":true
+        },
+        {
+            "id": 14,
+            "nome": "Proatividade e dinamismo na coleta de informações",
+            "dt_criacao": "01/01/2023",
+            "situacao":true
+        }
+    ]
+}

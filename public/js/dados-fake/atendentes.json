@@ -1,0 +1,37 @@
+{
+    "data": [
+        {
+            "id": 1,
+            "matricula": "15.289",
+            "nome": "Manuela Jéssica Moreira",
+            "dt_admissao": "01/01/2023",
+            "situacao":true,
+            "usuario": {
+                "id": 15,
+                "nome": "Office"
+            }
+        },
+        {
+            "id": 2,
+            "matricula": "15.290",
+            "nome": "Clarice Nair Nascimento",
+            "dt_admissao": "01/01/2023",
+            "situacao":true,
+            "usuario": {
+                "id": 15,
+                "nome": "Office"
+            }
+        },
+        {
+            "id": 2,
+            "matricula": "15.291",
+            "nome": "Vanessa Camargo Correia",
+            "dt_admissao": "01/01/2023",
+            "situacao":true,
+            "usuario": {
+                "id": 15,
+                "nome": "Office"
+            }
+        }
+    ]
+}

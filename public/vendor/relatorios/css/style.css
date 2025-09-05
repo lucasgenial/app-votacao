@@ -1,0 +1,127 @@
+body {
+    font-family: 'Arial', sans-serif;
+    margin: 20px;
+    background-color: #fff;
+}
+
+.header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    border-bottom: 5px solid #ccc;
+    padding-bottom: 10px;
+}
+
+.header img {
+    height: 80px;
+}
+
+.header .info {
+    text-align: center;
+    font-size: 14px;
+    font-weight: bold;
+}
+
+.header-title {
+    background: #ccc;
+    text-align: center;
+    font-size: 20px;
+    font-weight: bold;
+    padding: 8px;
+    margin-top: 10px;
+}
+
+.cards {
+    display: flex;
+    justify-content: space-between;
+    margin-top: 20px;
+    gap: 15px;
+}
+
+.card-summary {
+    flex: 1;
+    border: 1px solid #eee;
+    border-left: 5px solid #28a745;
+    border-radius: 5px;
+    padding: 15px;
+    background: #fff;
+    box-shadow: 0 2px 6px rgba(0, 0, 0, 0.1);
+}
+
+.card-summary.red {
+    border-left-color: #dc3545;
+}
+
+.card-summary.blue {
+    border-left-color: #007bff;
+}
+
+.card-summary i {
+    float: right;
+    font-size: 30px;
+}
+
+.meta-table td {
+    background: #f1f1f1;
+    padding: 10px;
+    font-weight: bold;
+}
+
+.meta-table td:last-child {
+    background: #e0e0e0;
+    font-weight: normal;
+}
+
+footer {
+    text-align: center;
+    font-size: 12px;
+    margin-top: 40px;
+    border-top: 1px solid #ccc;
+    padding-top: 10px;
+    color: #777;
+}
+
+#tabela-ranking tbody tr {
+    transition: transform 0.2s ease-in-out, box-shadow 0.2s ease-in-out;
+    cursor: pointer;
+}
+
+#tabela-ranking tbody tr:hover {
+    transform: scale(1.01);
+    box-shadow: 0 4px 10px rgba(0, 0, 0, 0.08);
+    background-color: #f8f9fa !important;
+}
+
+@media (hover: hover) and (pointer: fine) {
+    #tabela-ranking tbody tr:hover {
+        transform: scale(1.01);
+        box-shadow: 0 4px 10px rgba(0, 0, 0, 0.08);
+        background-color: #f8f9fa !important;
+    }
+}
+
+.card-summary {
+    border-radius: 10px;
+    color: white;
+    box-shadow: 0 4px 10px rgba(0, 0, 0, 0.1);
+}
+
+.card-summary.green {
+    background: linear-gradient(135deg, #28a745, #45c96a);
+}
+
+.card-summary.red {
+    background: linear-gradient(135deg, #dc3545, #ff5c70);
+}
+
+.card-summary.blue {
+    background: linear-gradient(135deg, #007bff, #00aaff);
+}
+
+.card-summary {
+    transition: transform 0.2s ease-in-out;
+}
+
+.card-summary:hover {
+    transform: scale(1.03);
+}

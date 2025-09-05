@@ -1,0 +1,37 @@
+{
+    "data": [
+        {
+            "id": 1,
+            "dt_criacao": "01/01/2023 - 15:33:15",
+            "turno": "MANHÃ",
+            "lapso_temporal": "01/01/2023 - 15/01/2023",
+            "situacao":true,
+            "usuario": {
+                "id": 15,
+                "nome": "Office"
+            }
+        },
+        {
+            "id": 2,
+            "dt_criacao": "01/01/2023 - 15:33:15",
+            "turno": "TODOS",
+            "lapso_temporal": "16/01/2023 - 31/01/2023",
+            "situacao":true,
+            "usuario": {
+                "id": 15,
+                "nome": "Office"
+            }
+        },
+        {
+            "id": 3,
+            "dt_criacao": "01/01/2023 - 15:33:15",
+            "turno": "MANHÃ",
+            "lapso_temporal": "01/02/2023 - 15/02/2023",
+            "situacao":true,
+            "usuario": {
+                "id": 15,
+                "nome": "Office"
+            }
+        }
+    ]
+}

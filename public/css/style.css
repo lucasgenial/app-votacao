@@ -1,0 +1,288 @@
+/**
+{
+  box-sizing: border-box;
+}
+
+body {
+  font-family: Arial, sans-serif;
+  margin: 0;
+  padding: 0;
+  background: #f0f0f0;
+  overflow-x: hidden;
+}
+*/
+
+/* Swiper geral */
+.swiper {
+  width: 100%;
+  max-width: 480px;
+  margin: 40px auto;
+}
+
+.swiper-wrapper {
+  width: 100%;
+}
+
+.card-info {
+  padding: 15px;
+  text-align: justify;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+}
+
+.card-info button {
+  margin-top: 20px;
+  padding: 12px 24px;
+  font-size: 1rem;
+  background-color: #007bff;
+  color: #fff;
+  border: none;
+  border-radius: 8px;
+  cursor: pointer;
+  box-shadow: 0 4px 10px rgba(0, 0, 0, 0.15);
+  transition: background-color 0.3s ease;
+}
+
+.card-info button:hover {
+  background-color: #0056b3;
+}
+
+/* Slide padrão */
+.swiper-slide {
+  background: #fff;
+  border-radius: 12px;
+  box-shadow: 0 2px 10px rgba(0, 0, 0, 0.1);
+  overflow: hidden;
+  position: relative;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: flex-start;
+
+  /* Tamanho mínimo e responsivo */
+  width: 100%;
+  min-height: 520px;
+  height: 75vh;
+  max-height: 90vh;
+  box-sizing: border-box;
+  padding: 16px;
+}
+
+/* Container de imagem com zoom */
+.swiper-zoom-container,
+.imagem-com-legenda {
+  width: 100%;
+  max-width: 360px;
+  height: 360px;
+  position: relative;
+  overflow: auto; /* permite scroll interno */
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  background: #fff;
+  border-radius: 10px;
+  box-shadow: 0 2px 10px rgba(0,0,0,0.1);
+}
+
+.imagem-com-legenda {
+  position: relative;
+  width: 100%;
+  max-width: 440px;  /* Aumenta o espaço ocupado pela imagem */
+  margin: 0 auto;
+  padding: 0 8px;    /* Margem interna lateral menor */
+  box-sizing: border-box;
+}
+
+
+/* A imagem respeita o limite e mantém proporção, com scroll se necessário */
+.swiper-zoom-container img,
+.imagem-com-legenda img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover; /* a imagem cresce e cobre tudo, com possível corte */
+  display: block;
+  margin: 0 auto;
+  border-radius: 10px;
+}
+
+.swiper-zoom-container img {
+  display: block;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;  /* Garante preenchimento uniforme */
+  border-radius: 10px;
+  max-height: 400px;
+}
+
+/* Texto inferior na imagem */
+.zoom-instruction {
+  position: absolute;
+  bottom: 8px;
+  left: 10px;
+  font-size: 0.8rem;
+  background-color: rgba(0, 0, 0, 0.6);
+  color: #fff;
+  padding: 0px;
+  border-radius: 5px;
+  pointer-events: none;
+  z-index: 2;
+}
+
+/* Botões de votação e navegação */
+.buttons {
+  display: flex;
+  justify-content: center;
+  gap: 15px;
+  margin: 20px 0;
+}
+
+/* Botões gerais */
+button {
+  border: none;
+  cursor: pointer;
+}
+
+/* Botões de votação (grandes) */
+.vote-btn {
+  width: 64px;
+  height: 64px;
+  border-radius: 50%;
+  border: none;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  color: white;
+  font-size: 26px;
+  cursor: pointer;
+  transition: transform 0.2s ease, box-shadow 0.3s ease;
+  box-shadow: 0 4px 10px rgba(0, 0, 0, 0.2);
+}
+
+.vote-btn:hover {
+  transform: scale(1.1);
+}
+
+/* ❤️ BOTÃO DE LIKE */
+.vote-btn.like {
+  background: linear-gradient(135deg, #43e97b, #38f9d7); /* Verde água */
+}
+
+/* ❌ BOTÃO DE DISLIKE */
+.vote-btn.dislike {
+  background: linear-gradient(135deg, #ff416c, #ff4b2b); /* Vermelho */
+}
+
+/* ⏳ BOTÃO DE NEUTRO */
+/* Botões de navegação (menores) */
+.nav-btn {
+  width: 42px;
+  height: 42px;
+  border-radius: 50%;
+  background: linear-gradient(135deg, #007bff, #00c6ff);
+  color: white;
+  font-size: 20px;
+  border: none;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  cursor: pointer;
+  box-shadow: 0 3px 8px rgba(0, 0, 0, 0.15);
+  transition: transform 0.2s ease;
+}
+
+.nav-btn:hover {
+  transform: scale(1.1);
+}
+
+.btn-action {
+  background-color: #007bff;
+  color: #fff;
+  border: none;
+  padding: 12px 24px;
+  font-size: 1rem;
+  border-radius: 8px;
+  box-shadow: 0 4px 6px rgba(0,0,0,0.1);
+  cursor: pointer;
+  transition: background-color 0.3s ease;
+  margin-top: 20px;
+}
+
+.btn-action:hover {
+  background-color: #0056b3;
+}
+
+/* Rodapé */
+footer {
+  text-align: center;
+  padding: 20px;
+  font-size: 0.85rem;
+  color: #666;
+}
+
+/* Zoom com medium-zoom */
+.medium-zoom-overlay {
+  z-index: 9998 !important;
+}
+
+.medium-zoom-image--opened {
+  z-index: 9999 !important;
+  position: relative;
+  box-shadow: 0 12px 40px rgba(0,0,0,0.4);
+  border-radius: 8px;
+}
+
+/*
+*
+* Deixa o TinyMCE com aparência de input Bootstrap
+*/
+.tox.tox-tinymce {
+    border: 1px solid #ced4da !important;
+    border-radius: 0.375rem !important;
+    box-shadow: none !important;
+    padding: 0 !important;
+}
+
+.tox.tox-tinymce:focus-within {
+    border-color: #86b7fe !important;
+    box-shadow: 0 0 0 0.25rem rgba(13, 110, 253, 0.25) !important;
+}
+
+/**
+* Estilos para o Formulário de Acervo
+*/
+.btn-outline-primary {
+    padding: 10px 20px;
+    font-size: 1rem;
+    border-radius: 30px;
+}
+
+#previewImagem {
+    display: block;
+    margin: 0 auto;
+    border: 2px dashed #007bff;
+    background-color: #f8f9fa;
+    padding: 10px;
+    border-radius: 10px;
+    max-height: 300px;
+    object-fit: contain;
+    image-rendering: auto;
+}
+
+/**
+* Estilos para o Modal de Visualização de Acervo
+*/
+/* Imagem no modal de visualização */
+.modal-img-preview {
+    max-height: 300px;
+}
+
+/* Área de texto com descrição (curta ou visual) */
+.modal-descricao {
+    background-color: #f9f9f9;
+    max-height: 120px;
+    overflow-y: auto;
+    padding: 0.5rem;       /* equivalente a p-2 do Bootstrap */
+    border-radius: 0.25rem; /* equivalente a rounded */
+    border: 1px solid #dee2e6; /* equivalente a border padrão do Bootstrap */
+}

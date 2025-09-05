@@ -29,3 +29,6 @@ Thumbs.db
 *.zip
 *.tar
 *.tar.gz
+
+# grandes/binaries
+*.deb
